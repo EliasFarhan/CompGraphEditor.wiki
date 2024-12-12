@@ -1,0 +1,23 @@
+Libraries used:
+* SDL2
+* dearimgui
+* assimp
+* libktx
+* glew
+* volk
+* stb (stb_image)
+* pybind11
+* sol2
+* physfs
+* glm
+* fmt
+* protobuf
+* vma
+* spriv-cross 
+* nlohman-json
+* argh
+* imnodes
+* imfile-browser
+* tracy
+* NekoLib
+* concurrent_queue
